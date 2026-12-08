@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Janu-Priya/Leetcode/tree/master/0009-palindrome-number) |
+| [0412-fizz-buzz](https://github.com/Janu-Priya/Leetcode/tree/master/0412-fizz-buzz) |
 | [0877-stone-game](https://github.com/Janu-Priya/Leetcode/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Janu-Priya/Leetcode/tree/master/1140-stone-game-ii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Janu-Priya/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/Janu-Priya/Leetcode/tree/master/0412-fizz-buzz) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Janu-Priya/Leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Janu-Priya/Leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Janu-Priya/Leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -160,4 +162,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Janu-Priya/Leetcode/tree/master/0303-range-sum-query-immutable) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/Janu-Priya/Leetcode/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
