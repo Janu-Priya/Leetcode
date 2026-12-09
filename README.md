@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Janu-Priya/Leetcode/tree/master/0001-two-sum) |
+| [0242-valid-anagram](https://github.com/Janu-Priya/Leetcode/tree/master/0242-valid-anagram) |
 | [0930-binary-subarrays-with-sum](https://github.com/Janu-Priya/Leetcode/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Janu-Priya/Leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1386-cinema-seat-allocation](https://github.com/Janu-Priya/Leetcode/tree/master/1386-cinema-seat-allocation) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/Janu-Priya/Leetcode/tree/master/0242-valid-anagram) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Janu-Priya/Leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3731-find-missing-elements](https://github.com/Janu-Priya/Leetcode/tree/master/3731-find-missing-elements) |
 ## Depth-First Search
@@ -111,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/Janu-Priya/Leetcode/tree/master/0242-valid-anagram) |
 | [0412-fizz-buzz](https://github.com/Janu-Priya/Leetcode/tree/master/0412-fizz-buzz) |
 | [1360-number-of-days-between-two-dates](https://github.com/Janu-Priya/Leetcode/tree/master/1360-number-of-days-between-two-dates) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Janu-Priya/Leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
