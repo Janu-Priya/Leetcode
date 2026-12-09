@@ -109,10 +109,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/Janu-Priya/Leetcode/tree/master/0125-valid-palindrome) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Janu-Priya/Leetcode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/Janu-Priya/Leetcode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Janu-Priya/Leetcode/tree/master/0242-valid-anagram) |
 | [0412-fizz-buzz](https://github.com/Janu-Priya/Leetcode/tree/master/0412-fizz-buzz) |
 | [1360-number-of-days-between-two-dates](https://github.com/Janu-Priya/Leetcode/tree/master/1360-number-of-days-between-two-dates) |
